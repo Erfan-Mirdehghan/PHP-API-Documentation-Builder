@@ -44,19 +44,6 @@
    - Agrega enlaces sociales (opcional)
 4. **Importante**: ¡Elimina `setup.php` después de instalar!
 
-## 📁 Estructura de Archivos
-
-/
-├── index.php # Página principal de documentación
-├── admin.php # Panel de administración
-├── setup.php # Asistente de instalación
-├── config.php # Configuración y funciones principales
-├── .htaccess # Configuración de seguridad (opcional)
-└── data/ # Carpeta de base de datos (auto-creada)
-├── uploads/ # Archivos subidos
-└── *.sqlite/json # Archivos de base de datos
-
-
 ## 🛠️ Requisitos
 
 - PHP 7.4 o superior
