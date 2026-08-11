@@ -44,17 +44,6 @@
    - Add social links (optional)
 4. **Important**: Delete `setup.php` after installation!
 
-## 📁 File Structure
-/
-├── index.php # Main documentation page
-├── admin.php # Admin panel
-├── setup.php # Installation wizard
-├── config.php # Core settings & functions
-├── .htaccess # Security settings (optional)
-└── data/ # Database folder (auto-created)
-├── uploads/ # Uploaded files
-└── *.sqlite/json # Database files
-
 
 ## 🛠️ Requirements
 
